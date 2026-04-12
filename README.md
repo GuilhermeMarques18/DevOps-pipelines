@@ -1,36 +1,39 @@
 # DevOps Pipeline 
 
-Um projeto de estudo focado na introdução e prática de **CI/CD** utilizando **GitHub Actions** e **Node.js**.
+A study project focused on introducing and practicing **CI/CD** using **GitHub Actions** and **Node.js**.
 
-##  Sobre o Projeto
+## About the Project
 
-Este repositório contém uma aplicação Node.js minimalista criada para simular a execução de scripts e testes automatizados. O objetivo principal é servir como base para demonstrar como uma esteira de Integração Contínua (CI) funciona na prática toda vez que um novo código é enviado para o repositório.
+This repository contains a minimal Node.js application created to simulate the execution of scripts and automated tests. The main goal is to demonstrate how a Continuous Integration (CI) pipeline works in practice whenever new code is pushed to the repository.
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Technologies Used
 
-* **Node.js:** Ambiente de execução dos scripts e simulação de testes.
-* **NPM:** Gerenciador de pacotes e scripts.
-* **GitHub Actions:** Automação do fluxo de trabalho de CI/CD.
+- **Node.js:** Runtime environment for executing scripts and simulating tests.
+- **NPM:** Package manager and script runner.
+- **GitHub Actions:** Workflow automation for CI/CD.
 
-## 🚀 Como Executar Localmente
+## 🚀 How to Run Locally
 
-Certifique-se de ter o [Node.js](https://nodejs.org/) instalado em sua máquina.
+Make sure you have Node.js installed on your machine.
 
-**1. Clone o repositório:**
+### 1. Clone the repository
 ```bash
-git clone [https://github.com/GuilhermeMarques18/DevOps-pipelines.git](https://github.com/GuilhermeMarques18/DevOps-pipelines.git)
+git clone https://github.com/GuilhermeMarques18/DevOps-pipelines.git
 cd DevOps-pipelines
+```
 
-2. Execute a aplicação:
-O script principal da aplicação pode ser rodado com o comando:
+### 2. Run the application
+```bash
+npm start
+```
 
-Bash
-npm run run
-3. Execute os testes:
-Para rodar a simulação de testes configurada no projeto, utilize:
-
-Bash
+### 3.Run the tests
+To execute the test simulation configured in the project, run:
+```bash
 npm test
+```
 
-⚙️ Integração Contínua (CI)
-Este projeto possui um fluxo de trabalho configurado no GitHub Actions. Toda vez que um push é feito na branch main, a esteira é acionada automaticamente para configurar o ambiente Node.js e executar o comando npm test, garantindo a integridade contínua do código.
+⚙️ Continuous Integration (CI)
+
+This project includes a GitHub Actions workflow.
+On every push to the main branch, the CI pipeline is automatically triggered to set up the Node.js environment and run the tests (npm test), ensuring continuous code integrity.
